@@ -1,1 +1,1 @@
-Welcome to the csgo-ai wiki!
+Trying out github wiki
